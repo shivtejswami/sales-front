@@ -28,7 +28,11 @@ import {
   Bot,
   Table,
   Phone,
-  TrendingUp
+  TrendingUp,
+  GitBranch,
+  AlarmClock,
+  Workflow,
+  Cloud
 } from 'lucide-react';
 
 const sidebarMenuItems = [
@@ -114,7 +118,13 @@ const sidebarMenuItems = [
     id: 'automations',
     label: 'Automations',
     icon: Sparkles,
-    href: '/automations'
+    href: null,
+    submenu: [
+      { id: 'workflows', label: 'Workflows', href: '/automations/workflows', icon: GitBranch },
+      { id: 'schedules', label: 'Schedules', href: '/automations/schedules', icon: AlarmClock },
+      { id: 'salesform', label: 'Salesform', href: '/automations/salesform', icon: Workflow },
+      { id: 'api-templates', label: 'API Templates', href: '/automations/api-templates', icon: Cloud }
+    ]
   },
   {
     id: 'integrations',
