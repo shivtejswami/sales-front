@@ -198,7 +198,7 @@ const Sidebar = () => {
         if (currentItem && currentItem.submenu) {
           const buttonElement = itemRefs.current[openMenuId];
           const dropdownElement = document.querySelector(`[data-dropdown-id="${openMenuId}"]`);
-          
+           
           if (
             buttonElement &&
             !buttonElement.contains(event.target) &&
