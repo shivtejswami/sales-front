@@ -126,7 +126,7 @@ const sidebarMenuItems = [
       { id: 'api-templates', label: 'API Templates', href: '/automations/api-templates', icon: Cloud }
     ]
   },
-  {
+  { 
     id: 'integrations',
     label: 'Integrations',
     icon: LinkIcon,
