@@ -128,7 +128,7 @@ const sidebarMenuItems = [
   },
   { 
     id: 'integrations',
-    label: 'Integrations',
+    label: 'Integrations', 
     icon: LinkIcon,
     href: '/integrations'
   },
