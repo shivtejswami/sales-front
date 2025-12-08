@@ -118,7 +118,7 @@ const sidebarMenuItems = [
     id: 'automations',
     label: 'Automations',
     icon: Sparkles,
-    href: null,
+    href: null, 
     submenu: [
       { id: 'workflows', label: 'Workflows', href: '/automations/workflows', icon: GitBranch },
       { id: 'schedules', label: 'Schedules', href: '/automations/schedules', icon: AlarmClock },
