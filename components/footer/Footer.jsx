@@ -3,7 +3,7 @@ const Footer = () => (
     <div className="text-center text-xs md:text-sm text-gray-500">
       © 2024 Admin Panel. All rights reserved.
     </div>
-  </footer>
+  </footer> 
 );
 
 export default Footer;
