@@ -204,7 +204,7 @@ const Sidebar = () => {
             !buttonElement.contains(event.target) &&
             dropdownElement &&
             !dropdownElement.contains(event.target)
-          ) {
+          ) { 
             setOpenMenuId(null);
           }
         }
