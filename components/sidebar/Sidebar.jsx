@@ -132,7 +132,7 @@ const sidebarMenuItems = [
     icon: LinkIcon,
     href: '/integrations'
   },
-  {
+  { 
     id: 'ai-agents',
     label: 'AI Agents',
     icon: Bot,
